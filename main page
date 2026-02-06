@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Market Place Monasterevin | European Cuisine</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #1f2b24;
+      color: #f4f1ec;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(
+          rgba(0, 0, 0, 0.55),
+          rgba(0, 0, 0, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      font-style: italic;
+    }
+
+    .btn {
+      background: #3a5f4b;
+      color: #f4f1ec;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #d8cbb3;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .menu-item {
+      background: #26352d;
+      padding: 25px;
+      border-left: 5px solid #6b8f71;
+    }
+
+    .menu-item h3 {
+      margin-top: 0;
+      color: #d8cbb3;
+    }
+
+    .details {
+      text-align: center;
+      background: #18211c;
+    }
+
+    footer {
+      background: #111814;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      margin: 6px 0;
+      color: #cfc7b8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <h1>Market Place Monasterevin</h1>
+      <p>European Cuisine · Intimate · Warm & Welcoming</p>
+      <a href="#visit" class="btn">Reserve Your Table</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">Our Philosophy</h2>
+    <div class="about">
+      <p>
+        Market Place Monasterevin is a celebration of European cuisine,
+        thoughtfully prepared and served in an intimate setting.
+        Dark green walls, rich oak tones, candlelight, and carefully
+        sourced ingredients create a space where guests can relax,
+        connect, and savour every moment.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Menu Highlights</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <h3>Seasonal European Starters</h3>
+        <p>Fresh, elegant beginnings inspired by regional traditions.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Signature Mains</h3>
+        <p>Carefully crafted dishes using premium local and European ingredients.</p>
+      </div>
+      <div class="menu-item">
+        <h3>House Desserts</h3>
+        <p>Classic European desserts with a modern, refined touch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="details">
+    <h2 class="section-title">Visit Market Place</h2>
+    <p><strong>Location:</strong> Market Place, Monasterevin</p>
+    <p><strong>Opening Hours:</strong> Wednesday – Sunday · 5pm – Late</p>
+    <p><strong>Reservations:</strong> Phone or online booking recommended</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Market Place Monasterevin</p>
+    <p>European Dining in the Heart of Monasterevin</p>
+  </footer>
+
+</body>
+</html>
